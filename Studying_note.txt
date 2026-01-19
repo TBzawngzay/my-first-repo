@@ -1,0 +1,35 @@
+Ignition has four main parts -
+Gateway Webpage（ゲートウェイのウェブページ）は、すべての情報を保存し、各種の基本設定を行う場所です。
+Designer -> is a web-launched application that lets you configure and build projects( can be found on gateway webpage)
+Clients  -> Are the "runtimes" of the Vision Module.Launched from the Vision Client Launcher ( can be found on gateway webpage)
+Sessions Username -> T B Zawng Zay , Ignition, password -> Jayjay@1234
+http://localhost:8088/
+
+25/12/11
+Customizing the Gateway Homepage 
+---------------------------------
+  Gateway Settings -> Homepage Redirect URL
+The Command Line Utility
+------------------------
+  go cmd (Administer and change route to the location where ignition installed)
+  gwcmd -p , gwcmd -r , and make comission again in the https:/localhost/8088
+  
+25/12/12
+--------
+Making Ignition Gateway Backups
+-------------------------------
+2 ways to backup -> using the Gateway Webpage or from the Gateway Control Utility (GCU).
+Restore , automatic Gateway backup , making projects backup( export the projects )
+
+ Licensing and Activating Ignition
+ ---------------------------------
+ To activate ( offline and online ) 
+ 
+  Gateway Network
+  ----------------
+  Four major features (Remote Tags,Remote History Providers,Remote Alarms,Enterprise Administration Module (EAM))
+  Setting up the GW Network connection (incoming and outcoming)
+  SSL port for gateway network connections is actually 8060.
+  Remote Tag Providers -> 
+  Remote History Providers -> 
+  
